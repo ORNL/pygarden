@@ -1,6 +1,6 @@
 [project]
 name = "pygarden"
-version = "0.3.36"
+version = "0.3.37"
 readme = "README.md"
 description = "Package to perform everyday tasks - logging, accessing database, etc."
 authors = [
@@ -34,6 +34,7 @@ dependencies = [
     "rich",
     "loguru",
     "APScheduler",
+    "beautifulsoup4>=4.15.0",
 ]
 
 [project.optional-dependencies]
